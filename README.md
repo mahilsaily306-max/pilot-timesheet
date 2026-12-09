@@ -363,3 +363,6 @@ patch, are contributions too: open an issue with reproduction steps.
 
 Pilot Timesheet is licensed under the MIT License — see
 [LICENSE](LICENSE). Contributions are licensed under the same license.
+
+---
+*Contribution by claude-agent (autonomous open-source contribution).*
